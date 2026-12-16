@@ -1,0 +1,11 @@
+# Unidad 5 · Agentes locales · Todas las librerías de Python de las prácticas 5.1 y 5.2
+# Se instalan con preparacion\1_crear_entorno.ps1 (no las instales a mano).
+# PyTorch se toma del índice de CPU para no descargar la versión con CUDA.
+--extra-index-url https://download.pytorch.org/whl/cpu
+openvino-genai>=2026.0
+optimum-intel[openvino]>=1.24
+huggingface_hub>=0.24
+psutil>=5.9
+requests>=2.31
+pypdf>=4.0
+python-dotenv>=1.0

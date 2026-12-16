@@ -1,0 +1,21 @@
+UNIDAD 5 · AGENTES LOCALES · KIT DE PREPARACIÓN
+Introducción a la IA Agéntica · INFOTEC | Intel
+
+Este kit deja tu computadora lista para las prácticas 5.1 y 5.2.
+Sigue el manual "Práctica 0 · Infraestructura de la Unidad 5" paso a paso.
+
+Resumen:
+ 1. Descomprime este kit en C:\IA  (debe quedar C:\IA\unidad5)
+ 2. Comprueba que sigues teniendo Python 3.13 (Unidad 4) y Docker
+    Desktop (Unidad 3) (manual, paso 1)
+ 3. Doble clic en PREPARAR_TODO.bat
+ 4. Entrega la captura de la pantalla final (LISTO) y el archivo
+    RESULTADO_PREPARACION.txt
+
+Qué deja el kit en esta carpeta:
+ .venv\            entorno de Python con OpenVINO GenAI, Optimum Intel y PyTorch (CPU)
+ modelos\          Qwen3-0.6B original y convertido (FP16, INT8, INT4) para OpenVINO GenAI
+ ovms\models\      Qwen3-1.7B INT4 y Qwen3-0.6B INT4 para OpenVINO Model Server (Docker)
+ preparacion\      los scripts de este kit
+
+No borres ni muevas esta carpeta: las prácticas se descomprimen dentro de ella.
